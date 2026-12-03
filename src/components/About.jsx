@@ -39,24 +39,6 @@ export default function About() {
           </div>
         </div>
 
-        <div className="about-metrics-row">
-          <div className="metric-box">
-            <span className="metric-val">2005</span>
-            <span className="metric-desc">Founded in Tamil Nadu</span>
-          </div>
-          <div className="metric-box">
-            <span className="metric-val">40+</span>
-            <span className="metric-desc">Tier-1 Corporate Clients</span>
-          </div>
-          <div className="metric-box">
-            <span className="metric-val">500k+</span>
-            <span className="metric-desc">Components Shipped Annually</span>
-          </div>
-          <div className="metric-box">
-            <span className="metric-val">0</span>
-            <span className="metric-desc">Subcontractor Delays</span>
-          </div>
-        </div>
       </div>
     </section>
   );
