@@ -10,7 +10,6 @@ const CLIENTS = [
   { name: "Lotte", logo: asset("lotte logo.png") },
   { name: "TL India", logo: asset("tl india logo.png") },
   { name: "Oilfield", logo: asset("oilfield logo.png") },
-  { name: "Metaltek", logo: asset("metaltek logo.webp") },
 ];
 
 export default function ClientMarquee() {
