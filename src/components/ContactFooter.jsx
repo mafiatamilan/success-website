@@ -57,7 +57,7 @@ export default function ContactFooter({ onOpenQuote }) {
               </li>
               <li>
                 <a href="#services" onClick={scrollTo("services")}>
-                  MIG & TIG Welded Structures
+                  MIG Welded Structures
                 </a>
               </li>
               <li>
