@@ -16,15 +16,14 @@ export default function ContactFooter({ onOpenQuote }) {
           <div className="footer-col brand-col">
             <div className="footer-logo-row">
               <img
-                src={asset("Footer_logo.png")}
-                alt="Success Engineering Logo"
+                src={asset("success_logo.png")}
+                alt=""
                 className="footer-logo-img"
               />
               <span className="footer-brand-title">Success Engineering Enterprises</span>
             </div>
 
             <address className="footer-address">
-              <strong>Success Engineering Enterprises</strong> <br />
               DP-S-67, SIDCO Industrial Estate <br />
               Kakkalur, Tiruvallur - 602 003 <br />
               Tamil Nadu, India
