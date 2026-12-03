@@ -20,7 +20,7 @@ export default function ContactFooter({ onOpenQuote }) {
                 alt="Success Engineering Logo"
                 className="footer-logo-img"
               />
-              <span className="footer-brand-title">Success Engineering</span>
+              <span className="footer-brand-title">Success Engineering Enterprises</span>
             </div>
 
             <address className="footer-address">
@@ -53,7 +53,7 @@ export default function ContactFooter({ onOpenQuote }) {
               </li>
               <li>
                 <a href="#services" onClick={scrollTo("services")}>
-                  CNC Press Brake Bending
+                  CNC Turn Mill Operation
                 </a>
               </li>
               <li>
@@ -148,7 +148,7 @@ export default function ContactFooter({ onOpenQuote }) {
 
             <div className="footer-map-action">
               <a
-                href="https://maps.google.com/?q=DP-S-67+C,+SIDCO+INDUSTRIAL+ESTATE,+KAKKALORE,+TIRUVALLUR,+CH+-+602003"
+                href="https://maps.app.goo.gl/JAoNGMiqkjS7Ko5M9"
                 target="_blank"
                 rel="noreferrer"
                 className="footer-map-link"

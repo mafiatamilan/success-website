@@ -9,7 +9,7 @@ export default function About() {
             With Engineering Experience That Runs Deep.
           </h2>
           <p className="about-lead">
-            Established in 2005, Success Engineering Enterprises has operated as an owner-managed
+            Established in 2002, Success Engineering Enterprises has operated as an owner-managed
             contract manufacturing facility serving OEM leaders and engineering pioneers across India and
             global markets. We produce compact precision parts for automotive sub-assemblies as well as
             heavy structural weldments for power, infrastructure, and heavy transport.
