@@ -147,7 +147,7 @@ export default function ContactFooter({ onOpenQuote }) {
 
             <div className="footer-map-action">
               <a
-                href="https://maps.app.goo.gl/JAoNGMiqkjS7Ko5M9"
+                href="https://www.google.com/maps/place/SUCCESS+ENGINEERING+ENTERPRISES/@13.1268074,79.9387015,17z/data=!3m1!4b1!4m6!3m5!1s0x3a529027f3c24e8b:0x30514fe056f4b783!8m2!3d13.1268074!4d79.9412764!16s%2Fg%2F11vjy56789?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D"
                 target="_blank"
                 rel="noreferrer"
                 className="footer-map-link"
