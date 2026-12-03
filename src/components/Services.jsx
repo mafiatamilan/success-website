@@ -10,15 +10,6 @@ const SERVICES = [
     hoverImg: asset("1_hover.png"),
   },
   {
-    id: "cnc-bending",
-    tag: "CAPABILITY 02",
-    title: "CNC Press Brake & Metal Parts",
-    desc: "Multi-axis CNC hydraulic bending with automatic crowning compensation for exacting angular repeatability across long sections.",
-    specs: ["Tonnage: Up to 250 Ton", "Max Length: 3200 mm", "Angular Tolerance: ±0.2°"],
-    img: asset("2.png"),
-    hoverImg: asset("2_hover.png"),
-  },
-  {
     id: "assembly",
     tag: "CAPABILITY 03",
     title: "Welded Structures & Assembly",
