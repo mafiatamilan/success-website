@@ -120,6 +120,15 @@ export default function ContactFooter({ onOpenQuote }) {
                 </a>
               </li>
               <li>
+                <span className="contact-label">Local Enquiry:</span>
+                <a
+                  href="mailto:success.engineering@hotmail.com"
+                  className="contact-val"
+                >
+                  success.engineering@hotmail.com
+                </a>
+              </li>
+              <li>
                 <span className="contact-label">Solutions Desk:</span>
                 <a
                   href="mailto:solutions@successengineering.in"
