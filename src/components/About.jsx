@@ -5,7 +5,7 @@ export default function About() {
         <div className="section-head">
           <span className="eyebrow">WHO WE ARE</span>
           <h2 className="section-title">
-            Over 20 Years in Kakkalur Industrial Corridor. <br />
+            Over 20 Years in the Industrial Corridor. <br />
             With Engineering Experience That Runs Deep.
           </h2>
           <p className="about-lead">
