@@ -1,3 +1,4 @@
+import { asset } from "../assets";
 export default function Hero({ onOpenQuote }) {
   const exploreServices = () => {
     const el = document.getElementById("services");
@@ -52,7 +53,7 @@ export default function Hero({ onOpenQuote }) {
         <div className="hero-visual-card">
           <div className="hero-img-frame">
             <img
-              src="/Images/Homepage%20img.jpg"
+              src={asset("Homepage%20img.jpg")}
               alt="Industrial precision welding and fabrication shopfloor"
               className="hero-main-img"
             />
@@ -61,7 +62,7 @@ export default function Hero({ onOpenQuote }) {
 
           <div className="hero-floating-badge">
             <img
-              src="/Images/ISO%20LOGO.png"
+              src={asset("ISO%20LOGO.png")}
               alt="ISO 9001:2015 Certified by UCAS India"
               className="hero-badge-img"
             />

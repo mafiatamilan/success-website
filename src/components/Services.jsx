@@ -1,3 +1,4 @@
+import { asset } from "../assets";
 const SERVICES = [
   {
     id: "fabrication",
@@ -5,8 +6,8 @@ const SERVICES = [
     title: "Sheet Metal Fabrication",
     desc: "Complete custom metal fabrication for stainless steel, mild steel, and aluminum. High-precision sheet handling with zero warping.",
     specs: ["Gauge Range: 0.8 mm – 16 mm", "Materials: SS 304/316, MS, Aluminum", "Edge finish: Deburred & bevelled"],
-    img: "/Images/1.png",
-    hoverImg: "/Images/1_hover.png",
+    img: asset("1.png"),
+    hoverImg: asset("1_hover.png"),
   },
   {
     id: "cnc-bending",
@@ -14,8 +15,8 @@ const SERVICES = [
     title: "CNC Press Brake & Metal Parts",
     desc: "Multi-axis CNC hydraulic bending with automatic crowning compensation for exacting angular repeatability across long sections.",
     specs: ["Tonnage: Up to 250 Ton", "Max Length: 3200 mm", "Angular Tolerance: ±0.2°"],
-    img: "/Images/2.png",
-    hoverImg: "/Images/2_hover.png",
+    img: asset("2.png"),
+    hoverImg: asset("2_hover.png"),
   },
   {
     id: "assembly",
@@ -23,8 +24,8 @@ const SERVICES = [
     title: "Welded Structures & Assembly",
     desc: "Certified MIG, TIG, and spot welding for structural enclosures, frames, and sub-assemblies tested for pressure and vibration integrity.",
     specs: ["WPS / PQR Qualified Welders", "Fixtured welding jigs", "Clean slag-free welds"],
-    img: "/Images/3.png",
-    hoverImg: "/Images/3_hover.png",
+    img: asset("3.png"),
+    hoverImg: asset("3_hover.png"),
   },
   {
     id: "tooling-design",
@@ -32,8 +33,8 @@ const SERVICES = [
     title: "Tooling, Fixtures & Die Design",
     desc: "In-house design and fabrication of custom stamping dies, inspection gauges, and assembly jigs for rapid prototype and serial production.",
     specs: ["CAD/CAM integration", "Hardened tool steel dies", "Rapid turnaround"],
-    img: "/Images/4.png",
-    hoverImg: "/Images/4_hover.png",
+    img: asset("4.png"),
+    hoverImg: asset("4_hover.png"),
   },
   {
     id: "punching-tools",
@@ -41,8 +42,8 @@ const SERVICES = [
     title: "Punching, Shearing & Machine Tools",
     desc: "High-speed mechanical shearing and CNC turret punching for perforations, louvers, notches, and complex geometry blanks.",
     specs: ["Clean cut edges", "Minimal sheet distortion", "Rapid nesting efficiency"],
-    img: "/Images/5.png",
-    hoverImg: "/Images/5_hover.png",
+    img: asset("5.png"),
+    hoverImg: asset("5_hover.png"),
   },
 ];
 

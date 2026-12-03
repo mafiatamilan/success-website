@@ -1,3 +1,4 @@
+import { asset } from "../assets";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 
@@ -58,7 +59,7 @@ export default function Header({ onOpenQuote }) {
       <div className="navbar-pill-container">
         <Link to="/" className="navbar-brand" onClick={closeMenu}>
           <img
-            src="/Images/success_logo.png"
+            src={asset("success_logo.png")}
             alt="Success Engineering Enterprises Logo"
             className="navbar-brand-logo"
           />

@@ -1,3 +1,4 @@
+import { asset } from "../assets";
 export default function Quality({ onOpenQuote }) {
   return (
     <section className="quality-section" id="quality">
@@ -19,14 +20,14 @@ export default function Quality({ onOpenQuote }) {
           <div className="quality-visual-block">
             <div className="quality-image-card">
               <img
-                src="/Images/Metalplates.png"
+                src={asset("Metalplates.png")}
                 alt="Precision machined and calibrated metal plates inspection"
                 className="quality-photo"
                 loading="lazy"
               />
               <div className="quality-iso-badge-overlay">
                 <img
-                  src="/Images/ISO%20LOGO.png"
+                  src={asset("ISO%20LOGO.png")}
                   alt="ISO 9001:2015 Certification Seal"
                   className="quality-iso-img"
                 />

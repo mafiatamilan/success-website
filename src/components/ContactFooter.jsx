@@ -1,3 +1,4 @@
+import { asset } from "../assets";
 export default function ContactFooter({ onOpenQuote }) {
   const scrollTo = (id) => (e) => {
     e.preventDefault();
@@ -15,7 +16,7 @@ export default function ContactFooter({ onOpenQuote }) {
           <div className="footer-col brand-col">
             <div className="footer-logo-row">
               <img
-                src="/Images/Footer_logo.png"
+                src={asset("Footer_logo.png")}
                 alt="Success Engineering Logo"
                 className="footer-logo-img"
               />

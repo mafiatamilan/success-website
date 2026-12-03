@@ -1,15 +1,16 @@
+import { asset } from "../assets";
 import { useState } from "react";
 
 const CLIENTS = [
-  { name: "Godrej", logo: "/Images/Godrej-Logo.png" },
-  { name: "Rane TRW", logo: "/Images/rane trw logo.jpeg" },
-  { name: "Johnson Lifts", logo: "/Images/johnson logo.jpeg" },
-  { name: "Cooper", logo: "/Images/cooper logo.png" },
-  { name: "Schwing Stetter", logo: "/Images/schwing logo.png" },
-  { name: "Lotte", logo: "/Images/lotte logo.png" },
-  { name: "TL India", logo: "/Images/tl india logo.png" },
-  { name: "Oilfield", logo: "/Images/oilfield logo.png" },
-  { name: "Metaltek", logo: "/Images/metaltek logo.webp" },
+  { name: "Godrej", logo: asset("Godrej-Logo.png") },
+  { name: "Rane TRW", logo: asset("rane trw logo.jpeg") },
+  { name: "Johnson Lifts", logo: asset("johnson logo.jpeg") },
+  { name: "Cooper", logo: asset("cooper logo.png") },
+  { name: "Schwing Stetter", logo: asset("schwing logo.png") },
+  { name: "Lotte", logo: asset("lotte logo.png") },
+  { name: "TL India", logo: asset("tl india logo.png") },
+  { name: "Oilfield", logo: asset("oilfield logo.png") },
+  { name: "Metaltek", logo: asset("metaltek logo.webp") },
 ];
 
 export default function ClientMarquee() {
