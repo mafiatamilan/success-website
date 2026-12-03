@@ -10,6 +10,15 @@ const SERVICES = [
     hoverImg: asset("1_hover.png"),
   },
   {
+    id: "cnc-turn-mill",
+    tag: "CAPABILITY 02",
+    title: "CNC Turn Mill Operation",
+    desc: "CNC turning and milling for metal components with precise forms and machined features.",
+    specs: ["CNC turning", "CNC milling", "Machining to part specifications"],
+    img: asset("2.png"),
+    hoverImg: asset("2_hover.png"),
+  },
+  {
     id: "assembly",
     tag: "CAPABILITY 03",
     title: "Welded Structures & Assembly",
