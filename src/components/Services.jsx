@@ -1,11 +1,11 @@
 import { asset } from "../assets";
 const SERVICES = [
   {
-    id: "fabrication",
+    id: "sheet-metal",
     tag: "CAPABILITY 01",
-    title: "Sheet Metal Fabrication",
-    desc: "Complete custom metal fabrication for stainless steel, mild steel, and aluminum. High-precision sheet handling with zero warping.",
-    specs: ["Gauge Range: 0.8 mm – 16 mm", "Materials: SS 304/316, MS, Aluminum", "Edge finish: Deburred & bevelled"],
+    title: "Precision Sheet Metal Parts & Fabrication",
+    desc: "Precision sheet metal parts and fabrication for automotive and engineering applications.",
+    specs: ["Precision sheet metal parts", "Sheet metal fabrication"],
     img: asset("1.png"),
     hoverImg: asset("1_hover.png"),
   },
@@ -13,37 +13,37 @@ const SERVICES = [
     id: "cnc-turn-mill",
     tag: "CAPABILITY 02",
     title: "CNC Turn Mill Operation",
-    desc: "CNC turning and milling for metal components with precise forms and machined features.",
-    specs: ["CNC turning", "CNC milling", "Machining to part specifications"],
+    desc: "Turning and milling work alongside the company’s experience in machine building and tooling.",
+    specs: ["Lathe machining", "Vertical milling", "Machine building"],
     img: asset("2.png"),
     hoverImg: asset("2_hover.png"),
   },
   {
-    id: "assembly",
+    id: "automobile-parts",
     tag: "CAPABILITY 03",
-    title: "Welded Structures & Assembly",
-    desc: "Certified MIG, TIG, and spot welding for structural enclosures, frames, and sub-assemblies tested for pressure and vibration integrity.",
-    specs: ["WPS / PQR Qualified Welders", "Fixtured welding jigs", "Clean slag-free welds"],
-    img: asset("3.png"),
-    hoverImg: asset("3_hover.png"),
+    title: "Automobile Parts Production",
+    desc: "Production of precision parts for automobile applications.",
+    specs: ["Automobile parts", "Precision components"],
+    img: asset("5.png"),
+    hoverImg: asset("5_hover.png"),
   },
   {
     id: "tooling-design",
     tag: "CAPABILITY 04",
-    title: "Tooling, Fixtures & Die Design",
-    desc: "In-house design and fabrication of custom stamping dies, inspection gauges, and assembly jigs for rapid prototype and serial production.",
-    specs: ["CAD/CAM integration", "Hardened tool steel dies", "Rapid turnaround"],
+    title: "Precision Tool Development & Fixtures",
+    desc: "Design and development of precision tools and fixtures, supported by experience in fine blanking and machine building.",
+    specs: ["Precision tool development", "Fixture design", "Fine blanking"],
     img: asset("4.png"),
     hoverImg: asset("4_hover.png"),
   },
   {
-    id: "punching-tools",
+    id: "welding-fabrication",
     tag: "CAPABILITY 05",
-    title: "Punching, Shearing & Machine Tools",
-    desc: "High-speed mechanical shearing and CNC turret punching for perforations, louvers, notches, and complex geometry blanks.",
-    specs: ["Clean cut edges", "Minimal sheet distortion", "Rapid nesting efficiency"],
-    img: asset("5.png"),
-    hoverImg: asset("5_hover.png"),
+    title: "Industrial Welding & Fabrication",
+    desc: "Industrial welding and fabrication for automotive and engineering work.",
+    specs: ["Arc welding", "MIG welding", "Industrial fabrication"],
+    img: asset("3.png"),
+    hoverImg: asset("3_hover.png"),
   },
 ];
 
@@ -57,8 +57,8 @@ export default function Services({ onOpenQuote }) {
             <h2 className="section-title">Core Manufacturing Capabilities.</h2>
           </div>
           <p className="services-head-desc">
-            Equipped to process flat sheet metal into finished, inspection-verified assemblies under one
-            roof. Explore our core production domains:
+            Alongside these capabilities, the company supplies oilfield industrial parts for export.
+            Explore its current manufacturing and tooling services:
           </p>
         </div>
 

@@ -27,10 +27,9 @@ export default function Hero({ onOpenQuote }) {
         </h1>
 
         <p className="hero-intro">
-          We are Success Engineering Enterprises — a specialized contract manufacturing partner based in
-          SIDCO Industrial Estate, Kakkalur. We design, fabricate, and assemble precision sheet metal
-          components, heavy welded structures, and press-brake assemblies for automotive, energy, and
-          industrial leaders worldwide.
+          Success Engineering Enterprises makes precision sheet metal and automobile parts, develops
+          tools and fixtures, and provides industrial welding and fabrication. The company also supplies
+          oilfield industrial parts for export.
         </p>
 
         <div className="hero-action-row">
@@ -74,16 +73,16 @@ export default function Hero({ onOpenQuote }) {
 
           <div className="hero-stats-bar">
             <div className="hero-stat-cell">
-              <span className="hero-stat-num">20+</span>
-              <span className="hero-stat-label">Years Shopfloor Mastery</span>
+              <span className="hero-stat-num">22</span>
+              <span className="hero-stat-label">Years at TI Diamond Chain</span>
             </div>
             <div className="hero-stat-cell">
-              <span className="hero-stat-num">±0.05 mm</span>
-              <span className="hero-stat-label">Bending & CNC Tolerances</span>
+              <span className="hero-stat-num">10</span>
+              <span className="hero-stat-label">Years as Tool Room Head</span>
             </div>
             <div className="hero-stat-cell">
-              <span className="hero-stat-num">100%</span>
-              <span className="hero-stat-label">Single-Source In-House</span>
+              <span className="hero-stat-num">2002</span>
+              <span className="hero-stat-label">Founded in May</span>
             </div>
           </div>
         </div>

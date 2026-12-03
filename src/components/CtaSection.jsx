@@ -9,9 +9,8 @@ export default function CtaSection({ onOpenQuote }) {
               Tell us about your upcoming production specifications.
             </h2>
             <p className="cta-banner-desc">
-              Whether you need prototype fabrication, high-volume CNC bending, or complete
-              contract manufacturing: share your drawings (DXF, STEP, or PDF). Our engineering team
-              delivers a feasibility assessment and quotation within 24 hours.
+              Ask about precision sheet metal and automobile parts, tooling and fixtures, industrial
+              welding and fabrication, or oilfield parts supplied for export.
             </p>
             <div className="cta-banner-actions">
               <button
@@ -31,16 +30,16 @@ export default function CtaSection({ onOpenQuote }) {
           </div>
           <div className="cta-banner-specs">
             <div className="cta-spec-item">
-              <span className="cta-spec-val">24h</span>
-              <span className="cta-spec-lbl">Quote Turnaround</span>
+              <span className="cta-spec-val">2002</span>
+              <span className="cta-spec-lbl">Founded in May</span>
             </div>
             <div className="cta-spec-item">
-              <span className="cta-spec-val">±0.05mm</span>
-              <span className="cta-spec-lbl">Precision Tolerance</span>
+              <span className="cta-spec-val">ISO</span>
+              <span className="cta-spec-lbl">9001:2015 Certified</span>
             </div>
             <div className="cta-spec-item">
-              <span className="cta-spec-val">100%</span>
-              <span className="cta-spec-lbl">Quality Inspected</span>
+              <span className="cta-spec-val">Export</span>
+              <span className="cta-spec-lbl">Oilfield Parts Supply</span>
             </div>
           </div>
         </div>

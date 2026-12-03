@@ -9,32 +9,28 @@ export default function About() {
             With Engineering Experience That Runs Deep.
           </h2>
           <p className="about-lead">
-            Established in 2002, Success Engineering Enterprises has operated as an owner-managed
-            contract manufacturing facility serving OEM leaders and engineering pioneers across India and
-            global markets. We produce compact precision parts for automotive sub-assemblies as well as
-            heavy structural weldments for power, infrastructure, and heavy transport.
+            Success Engineering Enterprises produces precision sheet metal parts, automobile parts, and
+            industrial weldments. Its work also includes precision tool and fixture development, fine
+            blanking, machine building, and export supply of oilfield industrial parts.
           </p>
         </div>
 
         <div className="about-grid">
           <div className="about-card highlight">
-            <span className="about-card-tag">PHILOSOPHY</span>
-            <h3 className="about-card-title">An Extension of Your Production Line</h3>
+            <span className="about-card-tag">TOOLING</span>
+            <h3 className="about-card-title">Precision Tools & Fixtures</h3>
             <p className="about-card-text">
-              We operate not as an external supplier, but as a direct manufacturing extension. With
-              dedicated engineering contacts, quick tooling turnaround, and straightforward advisory, we
-              support your component lifecycle from rapid prototype stage through certified serial batch
-              runs.
+              Precision tool development, fixture design, fine blanking, and machine building are part of
+              the company’s manufacturing experience.
             </p>
           </div>
 
           <div className="about-card">
-            <span className="about-card-tag">CAPACITY</span>
-            <h3 className="about-card-title">Single-Source Industrial Infrastructure</h3>
+            <span className="about-card-tag">MANUFACTURING</span>
+            <h3 className="about-card-title">Parts, Fabrication & Export Supply</h3>
             <p className="about-card-text">
-              Under one coordinated facility in SIDCO Estate: CNC press brakes, shearing machines,
-              multi-process MIG/TIG welding cells, precision punching, and dedicated inspection bays.
-              Zero subcontractor dependencies; total schedule ownership.
+              Current services include precision sheet metal parts, sheet metal fabrication, automobile
+              parts production, industrial welding and fabrication, and oilfield parts supplied for export.
             </p>
           </div>
         </div>

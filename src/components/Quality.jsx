@@ -10,9 +10,8 @@ export default function Quality({ onOpenQuote }) {
             Certified by UCAS India Pvt. Ltd.
           </h2>
           <p className="section-lead">
-            Precision in custom metal fabrication is only as good as the measurement system backing it.
-            Our facility operates under audited quality management protocols ensuring full material
-            traceability and batch-to-batch consistency.
+            The certificate covers the manufacture and supply of pressed and precision machined
+            components for automotive and engineering applications.
           </p>
         </div>
 
@@ -41,22 +40,20 @@ export default function Quality({ onOpenQuote }) {
 
           <div className="quality-details-block">
             <h3 className="quality-detail-headline">
-              What ISO 9001:2015 Certification Means for Your Supply Chain
+              Current Certificate Details
             </h3>
             <p className="quality-detail-text">
-              Working with an ISO-certified contract manufacturer eliminates production risk.
-              Every batch produced at Success Engineering follows documented inspection procedures,
-              calibrated digital measuring instruments, and verified raw material origin.
+              Success Engineering Enterprises was initially certified on 25 January 2019. The supplied
+              certificate is valid from 25 January 2026 through 24 January 2027.
             </p>
 
             <div className="quality-stages-list">
               <div className="quality-stage-item">
                 <div className="stage-num">01</div>
                 <div>
-                  <h4 className="stage-title">Raw Material Verification</h4>
+                  <h4 className="stage-title">Certified Standard</h4>
                   <p className="stage-desc">
-                    Mill test certificates verified for tensile strength, chemical composition, and
-                    dimensional thickness before laser cutting or shear.
+                    ISO 9001:2015 quality management system, certified by UCAS India Private Limited.
                   </p>
                 </div>
               </div>
@@ -64,10 +61,10 @@ export default function Quality({ onOpenQuote }) {
               <div className="quality-stage-item">
                 <div className="stage-num">02</div>
                 <div>
-                  <h4 className="stage-title">First-Piece & In-Process Checks</h4>
+                  <h4 className="stage-title">Certified Scope</h4>
                   <p className="stage-desc">
-                    Digital height gauges, verniers, and angular bevel protractors verify critical bend
-                    angles and hole pitch before batch production is released.
+                    Manufacture and supply of pressed and precision machined components for automotive
+                    and engineering applications.
                   </p>
                 </div>
               </div>
@@ -75,23 +72,22 @@ export default function Quality({ onOpenQuote }) {
               <div className="quality-stage-item">
                 <div className="stage-num">03</div>
                 <div>
-                  <h4 className="stage-title">Final Dimensional & Weld Sign-Off</h4>
+                  <h4 className="stage-title">Certificate Validity</h4>
                   <p className="stage-desc">
-                    Visual dye-penetrant checks for structural welds, thread gauge testing, and final
-                    dimensional sign-off against engineering drawings.
+                    The supplied certificate is valid until 24 January 2027, subject to periodic audits.
                   </p>
                 </div>
               </div>
             </div>
 
             <div className="quality-action-row">
-              <button
-                type="button"
+              <a
                 className="btn btn-primary"
-                onClick={onOpenQuote}
+                href={`${import.meta.env.BASE_URL}Documents/ISO-9001-2015-Certificate.pdf`}
+                download="Success-Engineering-ISO-9001-2015-Certificate.pdf"
               >
-                Request Quality Manual & Certificate
-              </button>
+                Download ISO 9001:2015 Certificate
+              </a>
             </div>
           </div>
         </div>

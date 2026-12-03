@@ -47,7 +47,7 @@ export default function ContactFooter({ onOpenQuote }) {
             <ul className="footer-link-list">
               <li>
                 <a href="#services" onClick={scrollTo("services")}>
-                  Sheet Metal Fabrication
+                  Precision Sheet Metal Parts & Fabrication
                 </a>
               </li>
               <li>
@@ -57,17 +57,22 @@ export default function ContactFooter({ onOpenQuote }) {
               </li>
               <li>
                 <a href="#services" onClick={scrollTo("services")}>
-                  MIG Welded Structures
+                  Automobile Parts Production
                 </a>
               </li>
               <li>
                 <a href="#services" onClick={scrollTo("services")}>
-                  Tooling & Stamping Dies
+                  Precision Tool Development & Fixtures
                 </a>
               </li>
               <li>
                 <a href="#services" onClick={scrollTo("services")}>
-                  Punching & Shearing Tools
+                  Industrial Welding & Fabrication
+                </a>
+              </li>
+              <li>
+                <a href="#services" onClick={scrollTo("services")}>
+                  Oilfield Parts Supply for Export
                 </a>
               </li>
             </ul>

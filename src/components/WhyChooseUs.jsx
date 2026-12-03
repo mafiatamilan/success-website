@@ -1,33 +1,33 @@
 const PILLARS = [
   {
     num: "01",
-    tag: "Direct Responsibility",
-    title: "Dedicated Technical Lead",
-    desc: "From first engineering drawing review to delivery sign-off, you work directly with a senior production engineer. No intermediate sales layers, no translation errors.",
+    tag: "Experience",
+    title: "Tool Room Expertise",
+    desc: "Founder M. Mohamed Madhar served at TI Diamond Chain for 22 years, including 10 years as Tool Room Head.",
   },
   {
     num: "02",
-    tag: "Delivery Precision",
-    title: "Tight Production Scheduling",
-    desc: "Structured milestone tracking for prototypes and serial batches alike. Every stage — laser cut, press brake, weld, inspection — runs on synchronized lead times.",
+    tag: "Tooling",
+    title: "Fine Blanking & Machine Building",
+    desc: "The company profile describes experience in precision tool development, fine blanking, and machine building.",
   },
   {
     num: "03",
-    tag: "Agility",
-    title: "Direct In-House Workflow",
-    desc: "Under one industrial roof in SIDCO Estate, Kakkalur: shearing, bending, welding, tooling, and quality control. Fast decisions, immediate adjustments, zero transit delay.",
+    tag: "Manufacturing",
+    title: "Parts & Fabrication",
+    desc: "Current work includes precision sheet metal parts, sheet metal fabrication, automobile parts production, and industrial welding.",
   },
   {
     num: "04",
-    tag: "Predictability",
-    title: "Transparent Costing & BOMs",
-    desc: "Detailed Bill of Materials and clear unit cost breakdowns. You receive accurate lead-time estimates and material scrap optimization with zero hidden charges.",
+    tag: "Supply",
+    title: "Oilfield Parts for Export",
+    desc: "The company profile lists the supply of oilfield industrial parts for export.",
   },
   {
     num: "05",
-    tag: "Standards",
-    title: "ISO 9001:2015 Process Control",
-    desc: "Certified by UCAS India Pvt. Ltd. Every component follows calibrated gauge inspections, heat-number traceability, and rigorous dimensional tolerance verifications.",
+    tag: "Quality System",
+    title: "ISO 9001:2015 Certified",
+    desc: "The quality management system is certified by UCAS India Private Limited.",
   },
 ];
 
