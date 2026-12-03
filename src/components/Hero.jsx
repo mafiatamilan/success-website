@@ -14,7 +14,7 @@ export default function Hero({ onOpenQuote }) {
       <div className="container">
         <div className="hero-badge-row">
           <span className="hero-eyebrow-pill">
-            PRECISION FABRICATION & MACHINING · EST. 2005
+            PRECISION FABRICATION & MACHINING · EST. 2002
           </span>
           <span className="hero-iso-chip">
             <span className="chip-dot" /> ISO 9001:2015 Certified
