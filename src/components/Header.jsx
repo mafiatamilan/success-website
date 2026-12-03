@@ -64,7 +64,7 @@ export default function Header({ onOpenQuote }) {
             className="navbar-brand-logo"
           />
           <div className="navbar-brand-text-group">
-            <span className="navbar-brand-title">Success Engineering</span>
+            <span className="navbar-brand-title">Success Engineering Enterprise</span>
             <span className="navbar-brand-sub">Press & Precision · ISO 9001:2015</span>
           </div>
         </Link>
